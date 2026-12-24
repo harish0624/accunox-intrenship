@@ -1,0 +1,7 @@
+[
+  {"name": "Student A", "score": 82},
+  {"name": "Student B", "score": 67},
+  {"name": "Student C", "score": null},
+  {"name": "Student D", "score": 140},
+  {"name": "Student E", "score": 91}
+]
