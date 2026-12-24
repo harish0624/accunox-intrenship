@@ -41,3 +41,18 @@ The `books` table has these columns:
 | `publication_year` | INTEGER | First publication year, when available |
 
 The database file is created in the same folder where the script is run.
+
+## Import users from CSV
+
+The CSV importer reads `task3_csv/users.csv`, creates `task3_csv/users.db`, and
+prints the imported users.
+
+From the project folder, run:
+
+```powershell
+python task3_csv/import_users.py
+```
+
+The CSV needs `name` and `email` columns. Email validation checks for a basic
+address shape, such as `name@example.com`. It does not verify that the address
+exists or belongs to the person; that would require a confirmation step.
