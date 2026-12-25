@@ -1,4 +1,9 @@
-# Book API to SQLite
+# AccuKnox Internship Tasks
+
+This repository contains three small tasks: a book API importer, a student
+scores chart, and a CSV-to-SQLite importer.
+
+## Task 1: Fetch and Store Books
 
 This small Node.js script fetches book data from the Open Library API and saves it
 in a local SQLite database. It then prints the stored books in a table.
@@ -6,7 +11,7 @@ in a local SQLite database. It then prints the stored books in a table.
 The API query currently looks for "the lord of the rings". Each result is stored
 with its title, author(s), and first publication year.
 
-## Requirements
+### Requirements
 
 - Node.js 22 or newer
 - An internet connection
@@ -14,11 +19,12 @@ with its title, author(s), and first publication year.
 The script uses Node's built-in `node:sqlite` module, so there are no npm packages
 to install.
 
-## Running it
+### Running it
 
-From the project folder:
+From the repository root:
 
 ```powershell
+Set-Location task1_books
 node api.js
 ```
 
@@ -29,7 +35,7 @@ records and adds any new ones.
 You should see a table of books in the terminal. Node may print an experimental
 warning for `node:sqlite`; that warning does not stop the script from running.
 
-## Database
+### Database
 
 The `books` table has these columns:
 
@@ -42,12 +48,44 @@ The `books` table has these columns:
 
 The database file is created in the same folder where the script is run.
 
-## Import users from CSV
+## Task 2: Create a Student Scores Chart
+
+This Python script reads student scores from a local JSON endpoint, skips
+records without a valid score, calculates the average, and creates a bar chart.
+
+### Requirements
+
+- Python 3
+- Packages listed in `requirements.txt`
+
+Install the packages from the repository root:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Start the local JSON server from the repository root:
+
+```powershell
+python -m http.server 8000 --directory task2_scores/data
+```
+
+In another terminal, run the script from the repository root:
+
+```powershell
+Set-Location task2_scores
+python scores.py
+```
+
+The chart is saved as `task2_scores/scores.png`. Scores must be numbers from 0
+to 100; malformed records and invalid scores are reported in the terminal.
+
+## Task 3: Import Users from CSV
 
 The CSV importer reads `task3_csv/users.csv`, creates `task3_csv/users.db`, and
 prints the imported users.
 
-From the project folder, run:
+From the repository root, run:
 
 ```powershell
 python task3_csv/import_users.py
