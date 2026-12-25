@@ -1,7 +1,7 @@
 # AccuKnox Internship Tasks
 
-This repository contains three small tasks: a book API importer, a student
-scores chart, and a CSV-to-SQLite importer.
+This repository contains three tasks under `Project_Assesment_1`: a book API
+importer, a student scores chart, and a CSV-to-SQLite importer.
 
 ## Task 1: Fetch and Store Books
 
@@ -24,7 +24,7 @@ to install.
 From the repository root:
 
 ```powershell
-Set-Location task1_books
+Set-Location Project_Assesment_1/task1_books
 node api.js
 ```
 
@@ -61,34 +61,35 @@ records without a valid score, calculates the average, and creates a bar chart.
 Install the packages from the repository root:
 
 ```powershell
-python -m pip install -r requirements.txt
+python -m pip install -r Project_Assesment_1/requirements.txt
 ```
 
 Start the local JSON server from the repository root:
 
 ```powershell
-python -m http.server 8000 --directory task2_scores/data
+python -m http.server 8000 --directory Project_Assesment_1/task2_scores/data
 ```
 
 In another terminal, run the script from the repository root:
 
 ```powershell
-Set-Location task2_scores
+Set-Location Project_Assesment_1/task2_scores
 python scores.py
 ```
 
-The chart is saved as `task2_scores/scores.png`. Scores must be numbers from 0
-to 100; malformed records and invalid scores are reported in the terminal.
+The chart is saved as `Project_Assesment_1/task2_scores/scores.png`. Scores must
+be numbers from 0 to 100; malformed records and invalid scores are reported in
+the terminal.
 
 ## Task 3: Import Users from CSV
 
-The CSV importer reads `task3_csv/users.csv`, creates `task3_csv/users.db`, and
-prints the imported users.
+The CSV importer reads `Project_Assesment_1/task3_csv/users.csv`, creates
+`Project_Assesment_1/task3_csv/users.db`, and prints the imported users.
 
 From the repository root, run:
 
 ```powershell
-python task3_csv/import_users.py
+python Project_Assesment_1/task3_csv/import_users.py
 ```
 
 The CSV needs `name` and `email` columns. Email validation checks for a basic
